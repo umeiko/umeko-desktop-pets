@@ -3,60 +3,66 @@
   "version": 1,
   "id": "rottweiler-dog",
   "name": "罗威纳",
-  "packVersion": "1.0.0",
+  "packVersion": "1.1.0",
   "author": "Umeko contributors",
   "license": "MIT",
   "description": "黑色短毛、棕褐眉点和自然垂耳，沉稳可靠又爱摇尾巴的罗威纳。",
   "states": {
-    "idle": "idle.webp",
-    "thinking": "thinking.webp",
-    "working": "working.webp",
-    "waiting": "waiting.webp",
-    "done": "done.webp",
-    "error": "error.webp"
+    "idle": "idle.gif",
+    "thinking": "thinking.gif",
+    "working": "working.gif",
+    "waiting": "waiting.gif",
+    "done": "done.gif",
+    "error": "error.gif"
   },
   "images": {
-    "idle.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.0
+    "idle.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2000,
+      "contentTop": 0.1953125,
+      "animated": true
     },
-    "thinking.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.028645833333333332
+    "thinking.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.181640625,
+      "animated": true
     },
-    "working.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 4,
-      "contentTop": 0.059895833333333336
+    "working.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.28125,
+      "animated": true
     },
-    "waiting.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.09895833333333333
+    "waiting.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2600,
+      "contentTop": 0.3671875,
+      "animated": true
     },
-    "done.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.0078125
+    "done.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.34765625,
+      "animated": true
     },
-    "error.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.0
+    "error.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.1953125,
+      "animated": true
     }
   },
   "dialogue": {
@@ -81,5 +87,6 @@
       "汪？一起看看哪里卡住了。",
       "别着急，我陪你重新检查。"
     ]
-  }
+  },
+  "englishName": "Rottweiler"
 }

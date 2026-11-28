@@ -1,0 +1,53 @@
+{
+  "deliveryFingerprint": "ae43ad2e5770d96f023caddf45f4d8b3712e55290e91d2245f7d9c4fc8497e45",
+  "pythonDesktopPet": [
+    {
+      "pet": "rottweiler-dog",
+      "state": "idle",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "rottweiler-dog",
+      "state": "thinking",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "rottweiler-dog",
+      "state": "working",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "rottweiler-dog",
+      "state": "waiting",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "rottweiler-dog",
+      "state": "done",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "rottweiler-dog",
+      "state": "error",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    }
+  ]
+}

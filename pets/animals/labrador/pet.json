@@ -3,60 +3,66 @@
   "version": 1,
   "id": "labrador-retriever",
   "name": "拉布拉多",
-  "packVersion": "1.0.0",
+  "packVersion": "1.1.0",
   "author": "Umeko contributors",
   "license": "MIT",
   "description": "奶油黄色短毛、垂耳、棕眼睛，温柔又有精神的拉布拉多。",
   "states": {
-    "idle": "idle.webp",
-    "thinking": "thinking.webp",
-    "working": "working.webp",
-    "waiting": "waiting.webp",
-    "done": "done.webp",
-    "error": "error.webp"
+    "idle": "idle.gif",
+    "thinking": "thinking.gif",
+    "working": "working.gif",
+    "waiting": "waiting.gif",
+    "done": "done.gif",
+    "error": "error.gif"
   },
   "images": {
-    "idle.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.059895833333333336
+    "idle.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2000,
+      "contentTop": 0.1953125,
+      "animated": true
     },
-    "thinking.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.0
+    "thinking.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.18359375,
+      "animated": true
     },
-    "working.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 4,
-      "contentTop": 0.06770833333333333
+    "working.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.3203125,
+      "animated": true
     },
-    "waiting.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.13802083333333334
+    "waiting.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2600,
+      "contentTop": 0.484375,
+      "animated": true
     },
-    "done.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.010416666666666666
+    "done.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.4296875,
+      "animated": true
     },
-    "error.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.0
+    "error.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.1953125,
+      "animated": true
     }
   },
   "dialogue": {
@@ -81,5 +87,6 @@
       "汪？这一步需要再看看。",
       "没关系，我陪你检查。"
     ]
-  }
+  },
+  "englishName": "Labrador Retriever"
 }

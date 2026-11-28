@@ -1,0 +1,53 @@
+{
+  "deliveryFingerprint": "ae43ad2e5770d96f023caddf45f4d8b3712e55290e91d2245f7d9c4fc8497e45",
+  "pythonDesktopPet": [
+    {
+      "pet": "ragdoll-cat",
+      "state": "idle",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "ragdoll-cat",
+      "state": "thinking",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "ragdoll-cat",
+      "state": "working",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "ragdoll-cat",
+      "state": "waiting",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "ragdoll-cat",
+      "state": "done",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "ragdoll-cat",
+      "state": "error",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    }
+  ]
+}

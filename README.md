@@ -6,11 +6,11 @@
 
 | 宠物 | 预览 | 下载 |
 | --- | --- | --- |
-| 拉布拉多 | ![拉布拉多](pets/animals/labrador/idle.webp) | [拉布拉多 ZIP](dist/animals/umeko-pet-labrador-1.0.0.zip) |
-| 布偶猫 | ![布偶猫](pets/animals/ragdoll/idle.webp) | [布偶猫 ZIP](dist/animals/umeko-pet-ragdoll-1.0.0.zip) |
-| 罗威纳 | ![罗威纳](pets/animals/rottweiler/idle.webp) | [罗威纳 ZIP](dist/animals/umeko-pet-rottweiler-1.0.0.zip) |
+| 拉布拉多 | ![拉布拉多](pets/animals/labrador/idle.gif) | [拉布拉多 ZIP](dist/animals/umeko-pet-labrador-1.1.0.zip) |
+| 布偶猫 | ![布偶猫](pets/animals/ragdoll/idle.gif) | [布偶猫 ZIP](dist/animals/umeko-pet-ragdoll-1.1.0.zip) |
+| 罗威纳 | ![罗威纳](pets/animals/rottweiler/idle.gif) | [罗威纳 ZIP](dist/animals/umeko-pet-rottweiler-1.1.0.zip) |
 
-每只宠物提供待机、思考、工作、等待、完成、出错六种透明循环动画，以及点击、悬停、拖动和任务结果台词。统一 384×384 画布；使用实际绘制的姿态帧，不通过拉伸身体制造动作。
+三只动物的 `1.1.0` 包提供待机、思考、工作、等待、完成、出错六段 512×512 透明循环 GIF，每段 56 帧。动作由 MiniMax H3 原生视频生成，绿幕抠像后保留全部正序帧。工作状态为四足原地走路。原片、控制图和实际提示词见[美术说明](art/README.md)。
 
 ## 人物
 
@@ -50,7 +50,15 @@ BanG Dream! 人物包 `1.0.1` 将工作状态更新为在实体笔记本电脑�
 
 月薪喵 `1.0.0` 包含待机、思考、工作、等待、完成、出错及捂鼻扇风的稀有待机七段 **512×512 透明循环 GIF**，内嵌人设与原创互动台词。工作时使用实体笔记本和带支撑脚的小桌。动作由 MiniMax H3 原生参考图视频生成，绿幕经 CPU 抠像得到透明背景；GIF 保留交付原字节。设计、作者出处、原片、实际提示词与验收校验记录见 [月薪喵美术目录](art/characters/yuexin-meow/yuexin-meow/)。
 
-每个包已内嵌专属 `persona` 和互动台词。Python v0.7.3 支持导入这些动画及彩蛋；人设生效需要支持悬浮小助手 `persona` 字段的新版客户端（当前 `main` 已支持）。
+### ONIMAI / 别当欧尼酱了！
+
+| 宠物 | 预览 | 下载 |
+| --- | --- | --- |
+| 绪山真寻 / Mahiro Oyama | ![绪山真寻](preview/characters/onimai/mahiro-oyama.png) | [真寻 ZIP](dist/characters/onimai/umeko-pet-mahiro-oyama-1.0.0.zip) |
+
+真寻 `1.0.0` 采用居家服造型，有六个常规状态与捂嘴打哈欠的稀有待机。工作时使用有支撑的小桌和实体笔记本，包内附人设与互动台词。详情见[真寻美术目录](art/characters/onimai/mahiro-oyama/)。
+
+人物包已内嵌专属 `persona` 和互动台词。Python v0.7.3 支持导入这些动画及彩蛋；人设生效需要支持悬浮小助手 `persona` 字段的新版客户端（当前 `main` 已支持）。
 
 ## 导入
 
@@ -70,7 +78,7 @@ python scripts/build_packs.py
 python -m http.server 43465 --bind 127.0.0.1
 ```
 
-仅重新打包人物 GIF、保留动物包原样时，使用 `python scripts/build_packs.py --characters-only`。这一步不重编码 GIF。预览页支持动物、人物、BanG Dream!、Hyouka、Piapro 和 Yuexin Meow 分类，只显示各包实际提供的动作，并支持浅深背景。
+打包脚本从各包的 `pet.json` 读取动画并原样写入 ZIP。只重打包人物时使用 `python scripts/build_packs.py --characters-only`。预览页提供 ONIMAI 等作品分类、状态切换和浅深背景。
 
 生成后用准备好 PySide6 的 Umeko Python 环境验证：
 
@@ -80,8 +88,8 @@ python scripts/validate_packs.py --desktop-source /path/to/umeko-desktop
 
 验证会调用宿主原有的 `import_pack` 和 `QImageReader`，真实解压到临时目录，检查全部动画帧、透明度、循环与格式限制；不会修改用户的形象库。
 
-`art/animals/*/atlas.png` 保存最终原画，制作方式和提示词见 [美术说明](art/README.md)。`catalog.json` 是本仓库的分类和下载索引，不会改变 Umeko 的导入协议。
+`art/animals/*/atlas.png` 保存旧版原画，当前 H3 动画的制作记录在对应的 `h3/` 目录。资源出处见[美术说明](art/README.md)，分类和下载信息见 `catalog.json`。
 
-已验证的导出环境为 Pillow 11.1.0 / libwebp 1.5.0；相同环境下重复导出的 ZIP 校验值一致。更换编码器版本后可能需要更新校验值。
+预览图导出使用 Pillow。相同环境下重复打包得到相同的 ZIP 校验值。
 
-本仓库原创动物资源与工具按 MIT 许可证提供。BanG Dream!、Hyouka、初音未来与月薪喵人物包属于非官方同人改编，原角色与系列权利归相应权利人；具体说明随包附在 `LICENSE.txt`，不以仓库 MIT 许可重新授予原角色权利。
+本仓库原创动物资源与工具按 MIT 许可证提供。BanG Dream!、Hyouka、初音未来、月薪喵与 ONIMAI 人物包属于非官方同人改编，原角色与系列权利归相应权利人，具体说明见各包 `LICENSE.txt`。

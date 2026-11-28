@@ -1,0 +1,61 @@
+{
+  "deliveryFingerprint": "3f2d46ab13ab91a5fe01612cb0783ca986c585b44caf65e961ac3cd7aa871fda",
+  "pythonDesktopPet": [
+    {
+      "pet": "mahiro-oyama",
+      "state": "idle",
+      "framesObserved": 39,
+      "expectedFrames": 39,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "mahiro-oyama",
+      "state": "thinking",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "mahiro-oyama",
+      "state": "working",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "mahiro-oyama",
+      "state": "waiting",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "mahiro-oyama",
+      "state": "done",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "mahiro-oyama",
+      "state": "error",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "mahiro-oyama",
+      "state": "idle-rare",
+      "framesObserved": 107,
+      "expectedFrames": 107,
+      "cycles": 2,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+For the target video, at 0.00 seconds, <Picture 1> (from [Shot 1]) is fully referenced. At 2.291667 seconds, <Picture 2> (the identical image) is fully referenced.
+integrated_multimodal_description: [Shot 1] The exact same individual Ragdoll cat. Seal bicolor Ragdoll, distinct white inverted V, blue eyes, pink nose, cream chest and white paws, brown plume tail. The same soft painted 2D storybook style and three-quarter right-facing view. A quiet seated idle loop. The paws and hips rest in their reference positions. The thick plume rests curled beside the hind paws. The chest breathes lightly, the eyes blink once briefly and reopen, then the animal returns to its original attentive seated expression. Fixed full-body camera, wide green space surrounding the complete ears, paws and tail. Uniform saturated green #00FF00 fills the background.
+overall_soundscape: Silence.
+non_diegetic_music: N/A.

@@ -3,60 +3,66 @@
   "version": 1,
   "id": "ragdoll-cat",
   "name": "布偶猫",
-  "packVersion": "1.0.0",
+  "packVersion": "1.1.0",
   "author": "Umeko contributors",
   "license": "MIT",
   "description": "海豹双色、蓝眼睛、白色倒 V 面纹和蓬松长尾，安静陪伴的布偶猫。",
   "states": {
-    "idle": "idle.webp",
-    "thinking": "thinking.webp",
-    "working": "working.webp",
-    "waiting": "waiting.webp",
-    "done": "done.webp",
-    "error": "error.webp"
+    "idle": "idle.gif",
+    "thinking": "thinking.gif",
+    "working": "working.gif",
+    "waiting": "waiting.gif",
+    "done": "done.gif",
+    "error": "error.gif"
   },
   "images": {
-    "idle.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.06510416666666667
+    "idle.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2000,
+      "contentTop": 0.1953125,
+      "animated": true
     },
-    "thinking.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.0
+    "thinking.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.18359375,
+      "animated": true
     },
-    "working.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 4,
-      "contentTop": 0.06770833333333333
+    "working.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.203125,
+      "animated": true
     },
-    "waiting.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.13020833333333334
+    "waiting.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2600,
+      "contentTop": 0.4375,
+      "animated": true
     },
-    "done.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.10416666666666667
+    "done.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.140625,
+      "animated": true
     },
-    "error.webp": {
-      "animated": true,
-      "width": 384,
-      "height": 384,
-      "frames": 6,
-      "contentTop": 0.0625
+    "error.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.1953125,
+      "animated": true
     }
   },
   "dialogue": {
@@ -80,5 +86,6 @@
       "喵？这里有点不对。",
       "慢慢检查，我等你。"
     ]
-  }
+  },
+  "englishName": "Ragdoll Cat"
 }

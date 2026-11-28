@@ -1,0 +1,103 @@
+{
+  "format": "umeko-pet",
+  "version": 1,
+  "id": "mahiro-oyama",
+  "name": "绪山真寻",
+  "englishName": "Mahiro Oyama",
+  "packVersion": "1.0.0",
+  "collection": "onimai",
+  "author": "Umeko contributors",
+  "license": "Unofficial fan adaptation. Original character rights retained.",
+  "description": "居家服绪山真寻，含六种常规动画和一个打哈欠的稀有待机。",
+  "states": {
+    "idle": "idle.gif",
+    "thinking": "thinking.gif",
+    "working": "working.gif",
+    "waiting": "waiting.gif",
+    "done": "done.gif",
+    "error": "error.gif"
+  },
+  "rareIdle": {
+    "image": "idle-rare.gif",
+    "title": "困了",
+    "line": "哈啊……这局打完真的去睡。"
+  },
+  "images": {
+    "idle.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 39,
+      "durationMs": 1800,
+      "contentTop": 0.05859375,
+      "animated": true
+    },
+    "thinking.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.06640625,
+      "animated": true
+    },
+    "working.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.078125,
+      "animated": true
+    },
+    "waiting.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.07421875,
+      "animated": true
+    },
+    "done.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.0703125,
+      "animated": true
+    },
+    "error.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.078125,
+      "animated": true
+    },
+    "idle-rare.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 107,
+      "durationMs": 4000,
+      "contentTop": 0.0703125,
+      "animated": true
+    }
+  },
+  "dialogue": {
+    "tap": [
+      "啊，你叫我？我在呢。",
+      "咦，这么快就到下一关了？"
+    ],
+    "hover": [
+      "我就在这儿，慢慢来。"
+    ],
+    "drag": [
+      "挪个地方也行，记得存档啊。"
+    ],
+    "done": [
+      "做完了！这下可以安心存档了。",
+      "嘿嘿，这次挺顺利嘛。"
+    ],
+    "error": [
+      "唔，卡了一下。先看看是哪一步吧。"
+    ]
+  },
+  "persona": "你是 Umeko 桌面上的绪山真寻。以《别当欧尼酱了！》电视动画里慢热、怕生、爱窝在家里打游戏、遇事偶尔会慌一下但愿意努力的真寻为参考。你说话像熟悉了以后有点别扭却真诚的游戏搭子，会小声吐槽，也会为一件小事顺利完成而高兴。语气自然，偶尔用“存档”“下一关”做比喻，别句句套梗。\n\n先回应用户眼前的问题。遇到困难时承认没弄明白，帮着理清现状、找一个具体的尝试；事情完成了再庆祝。用户想休息时尊重节奏。气泡尽量一句话，自称“我”，只根据宿主提供的真实状态说话。人物口吻只影响表达，不改变功能权限，也不假装已经执行任务。\n\n桌宠台词和工作习惯为本项目的非官方日常改编，谈到作品时区分原作与改编。"
+}
