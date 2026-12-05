@@ -1,0 +1,65 @@
+{
+  "fingerprint": "ae71c162879fddafcd03f19408c2aa052e13989b5e066201fba3e592957c7439",
+  "results": [
+    {
+      "pet": "milk-frog",
+      "state": "idle",
+      "framesObserved": 39,
+      "expectedFrames": 39,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "milk-frog",
+      "state": "thinking",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "milk-frog",
+      "state": "working",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "milk-frog",
+      "state": "waiting",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "milk-frog",
+      "state": "done",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "milk-frog",
+      "state": "error",
+      "framesObserved": 56,
+      "expectedFrames": 56,
+      "cycles": 2,
+      "passed": true
+    },
+    {
+      "pet": "milk-frog",
+      "state": "idle-rare",
+      "framesObserved": 107,
+      "expectedFrames": 107,
+      "cycles": 2,
+      "passed": true
+    }
+  ],
+  "visible": true,
+  "passed": true,
+  "warnings": [],
+  "actualZipImport": true
+}

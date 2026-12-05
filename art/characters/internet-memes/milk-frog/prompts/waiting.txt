@@ -1,0 +1,5 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. At 2.291667 seconds, the identical Picture 1 is fully referenced as the ending pose.
+integrated_multimodal_description: [Shot 1] A single yellow pear-shaped 3D Naiwa stands at a fixed scale in the same square side-three-quarter view. Its green-rimmed eyes, large clean cream belly, rounded gray-brown fingers and toes, proportions, lighting, and two planted feet match the input. The full figure stays within frame against the same exact flat chroma green background. The action fully settles to the opening pose and expression.
+A quiet, skeptical sideways glance in the style of Naiwa's well-known glance. Its eyes track slowly toward the camera, hold with one raised eyelid, then drift back to the opening gaze. Hands and feet stay settled. Fixed camera and fixed full-body scale, a continuous natural performance returning to the identical neutral reference pose.
+overall_soundscape: Silence.
+non_diegetic_music: N/A.

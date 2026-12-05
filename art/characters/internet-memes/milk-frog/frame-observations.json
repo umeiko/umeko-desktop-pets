@@ -1,0 +1,152 @@
+{
+  "fingerprint": "ae71c162879fddafcd03f19408c2aa052e13989b5e066201fba3e592957c7439",
+  "images": {
+    "idle": {
+      "frames": 39,
+      "distinctFrames": 39,
+      "durationMs": 1800,
+      "delayRangeMs": [
+        40,
+        50
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "transparentAllFrames": true,
+      "minimumBorderMargin": 44,
+      "meanBoundaryRGBDelta": [
+        0.7799720764160156,
+        0.6959266662597656,
+        0.9254150390625
+      ],
+      "gifSHA256": "ba6119f3df66b9a338b0e188f1833116d189d5282bc56bec8f60fb153c537a5a"
+    },
+    "thinking": {
+      "frames": 56,
+      "distinctFrames": 56,
+      "durationMs": 2400,
+      "delayRangeMs": [
+        40,
+        50
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "transparentAllFrames": true,
+      "minimumBorderMargin": 44,
+      "meanBoundaryRGBDelta": [
+        0.8100738525390625,
+        0.7181015014648438,
+        0.9449424743652344
+      ],
+      "gifSHA256": "2d9da5ba74dfcce4ebb2a6ef40af0b23cf511fd6509a2d7543b3dc02bd79b7fd"
+    },
+    "working": {
+      "frames": 56,
+      "distinctFrames": 56,
+      "durationMs": 2200,
+      "delayRangeMs": [
+        30,
+        40
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "transparentAllFrames": true,
+      "minimumBorderMargin": 42,
+      "meanBoundaryRGBDelta": [
+        1.1039810180664062,
+        0.9845809936523438,
+        1.3105812072753906
+      ],
+      "gifSHA256": "16427199c14fa77a8f1d80829638fd90313b4c50780d9d97f57fa2f6b969449d"
+    },
+    "waiting": {
+      "frames": 56,
+      "distinctFrames": 56,
+      "durationMs": 2400,
+      "delayRangeMs": [
+        40,
+        50
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "transparentAllFrames": true,
+      "minimumBorderMargin": 44,
+      "meanBoundaryRGBDelta": [
+        0.7188644409179688,
+        0.6636810302734375,
+        0.8167877197265625
+      ],
+      "gifSHA256": "f0091487bf39098df401a5204f25edf320eb1538526dc7a9ec700324379564d4"
+    },
+    "done": {
+      "frames": 56,
+      "distinctFrames": 56,
+      "durationMs": 2200,
+      "delayRangeMs": [
+        30,
+        40
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "transparentAllFrames": true,
+      "minimumBorderMargin": 44,
+      "meanBoundaryRGBDelta": [
+        0.7973823547363281,
+        0.7489204406738281,
+        0.9744758605957031
+      ],
+      "gifSHA256": "bb399a32c63b65c87bc8e914a6bd8e348dcbd18e64aa6c6f94df3cf499494d69"
+    },
+    "error": {
+      "frames": 56,
+      "distinctFrames": 56,
+      "durationMs": 2400,
+      "delayRangeMs": [
+        40,
+        50
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "transparentAllFrames": true,
+      "minimumBorderMargin": 44,
+      "meanBoundaryRGBDelta": [
+        0.7838096618652344,
+        0.7032928466796875,
+        0.920196533203125
+      ],
+      "gifSHA256": "fc87d3e52514c0b29dea0c070af8689274edcd01b54804c5f79b2f19f6989279"
+    },
+    "idle-rare": {
+      "frames": 107,
+      "distinctFrames": 107,
+      "durationMs": 4000,
+      "delayRangeMs": [
+        30,
+        40
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "transparentAllFrames": true,
+      "minimumBorderMargin": 44,
+      "meanBoundaryRGBDelta": [
+        0.7744789123535156,
+        0.7450675964355469,
+        0.9293441772460938
+      ],
+      "gifSHA256": "fb377d92e886b468e36ecd28dd8580dc40cb619a1a3f4415bed5e2d93e4c83d6"
+    }
+  }
+}

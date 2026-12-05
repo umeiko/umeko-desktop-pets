@@ -69,3 +69,9 @@
 下载[绪山真寻 1.0.0 ZIP](../../dist/characters/onimai/umeko-pet-mahiro-oyama-1.0.0.zip)即可导入。居家服造型配六个常规状态和一个打哈欠的稀有待机，均为 512×512 透明循环 GIF。等候、思考、完成、出错、工作各 56 帧，普通待机 39 帧，稀有待机 107 帧。
 
 [真寻美术目录](../../art/characters/onimai/mahiro-oyama/)保存设计、原片、实际提示词、透明处理及播放记录。
+
+## Internet Memes / 网络表情
+
+[奶蛙 1.0.0 ZIP](../../dist/characters/internet-memes/umeko-pet-milk-frog-1.0.0.zip)包含六个常规状态与经典捧腹大笑彩蛋。七段均为 512×512 透明循环 GIF，包内嵌人设和原创台词。工作动画保留实体笔记本、键盘接触和有支撑的小桌。
+
+[奶蛙美术目录](../../art/characters/internet-memes/milk-frog/)记录了 ImageGen 造型、H3 原片、抠像、提示词和实际 Python 播放结果。

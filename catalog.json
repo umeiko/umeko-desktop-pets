@@ -115,6 +115,21 @@
       "sha256": "29cef77b104af9b622f258584d5d4c453f0a0893bfc55d4f52e5761a1745fb5f"
     },
     {
+      "id": "milk-frog",
+      "name": "奶蛙",
+      "englishName": "Milk Frog",
+      "category": "characters",
+      "collection": "internet-memes",
+      "version": "1.0.0",
+      "description": "经典黄身奶蛙，含六种常规动画和一段捧腹大笑的稀有待机。",
+      "manifest": "pets/characters/internet-memes/milk-frog/pet.json",
+      "preview": "preview/characters/internet-memes/milk-frog.png",
+      "animation": "pets/characters/internet-memes/milk-frog/idle.gif",
+      "download": "dist/characters/internet-memes/umeko-pet-milk-frog-1.0.0.zip",
+      "bytes": 15525219,
+      "sha256": "953a04d5b3bbcd4688409a719ef1c1b6d451e493fe8f7d0b2177d48c3c6f5d18"
+    },
+    {
       "id": "mahiro-oyama",
       "name": "绪山真寻",
       "englishName": "Mahiro Oyama",

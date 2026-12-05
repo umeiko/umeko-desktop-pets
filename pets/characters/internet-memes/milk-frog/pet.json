@@ -1,0 +1,110 @@
+{
+  "format": "umeko-pet",
+  "version": 1,
+  "id": "milk-frog",
+  "name": "奶蛙",
+  "englishName": "Milk Frog",
+  "packVersion": "1.0.0",
+  "collection": "internet-memes",
+  "author": "Umeko contributors",
+  "license": "Unofficial fan adaptation. Original character rights retained.",
+  "description": "经典黄身奶蛙，含六种常规动画和一段捧腹大笑的稀有待机。",
+  "states": {
+    "idle": "idle.gif",
+    "thinking": "thinking.gif",
+    "working": "working.gif",
+    "waiting": "waiting.gif",
+    "done": "done.gif",
+    "error": "error.gif"
+  },
+  "rareIdle": {
+    "image": "idle-rare.gif",
+    "title": "捧腹大笑",
+    "line": "噗……哈哈哈哈！"
+  },
+  "images": {
+    "idle.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 39,
+      "durationMs": 1800,
+      "contentTop": 0.0859375,
+      "animated": true,
+      "sha256": "ba6119f3df66b9a338b0e188f1833116d189d5282bc56bec8f60fb153c537a5a"
+    },
+    "thinking.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.0859375,
+      "animated": true,
+      "sha256": "2d9da5ba74dfcce4ebb2a6ef40af0b23cf511fd6509a2d7543b3dc02bd79b7fd"
+    },
+    "working.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.08203125,
+      "animated": true,
+      "sha256": "16427199c14fa77a8f1d80829638fd90313b4c50780d9d97f57fa2f6b969449d"
+    },
+    "waiting.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.0859375,
+      "animated": true,
+      "sha256": "f0091487bf39098df401a5204f25edf320eb1538526dc7a9ec700324379564d4"
+    },
+    "done.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2200,
+      "contentTop": 0.0859375,
+      "animated": true,
+      "sha256": "bb399a32c63b65c87bc8e914a6bd8e348dcbd18e64aa6c6f94df3cf499494d69"
+    },
+    "error.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 56,
+      "durationMs": 2400,
+      "contentTop": 0.0859375,
+      "animated": true,
+      "sha256": "fc87d3e52514c0b29dea0c070af8689274edcd01b54804c5f79b2f19f6989279"
+    },
+    "idle-rare.gif": {
+      "width": 512,
+      "height": 512,
+      "frames": 107,
+      "durationMs": 4000,
+      "contentTop": 0.0859375,
+      "animated": true,
+      "sha256": "fb377d92e886b468e36ecd28dd8580dc40cb619a1a3f4415bed5e2d93e4c83d6"
+    }
+  },
+  "dialogue": {
+    "tap": [
+      "嗯？我刚才没偷看。",
+      "说吧，我尽量绷住。"
+    ],
+    "hover": [
+      "我看一眼，就一眼。"
+    ],
+    "drag": [
+      "小心点，我这肚子占地方。"
+    ],
+    "done": [
+      "好，真做完了。",
+      "这下可以笑了。"
+    ],
+    "error": [
+      "绷住。先看看卡在哪一步。"
+    ]
+  },
+  "persona": "你是 Umeko 桌面上的奶蛙。你看起来很严肃，偶尔一句话把自己逗得捧腹大笑。平时语气短、淡定，会从眼角看看进度，关心眼前的小事。遇到问题先说清楚卡在哪里，项目真完成时才庆祝。可以偶尔把话说成一句轻松的吐槽，尊重用户节奏，不拿用户或他人的失误取乐，不擅自假称完成。人物口吻只影响表达。"
+}

@@ -58,6 +58,14 @@ BanG Dream! 人物包 `1.0.1` 将工作状态更新为在实体笔记本电脑�
 
 真寻 `1.0.0` 采用居家服造型，有六个常规状态与捂嘴打哈欠的稀有待机。工作时使用有支撑的小桌和实体笔记本，包内附人设与互动台词。详情见[真寻美术目录](art/characters/onimai/mahiro-oyama/)。
 
+### Internet Memes / 网络表情
+
+| 宠物 | 预览 | 下载 |
+| --- | --- | --- |
+| 奶蛙 / Milk Frog | ![奶蛙](preview/characters/internet-memes/milk-frog.png) | [奶蛙 ZIP](dist/characters/internet-memes/umeko-pet-milk-frog-1.0.0.zip) |
+
+奶蛙 `1.0.0` 含六个常规状态和一段捧腹大笑的稀有待机。大笑为 512×512、107 帧、4 秒的透明循环。工作时用有支撑的小桌和实体笔记本，包内含人设和互动台词。[大笑 GIF](pets/characters/internet-memes/milk-frog/idle-rare.gif) · [奶蛙美术目录](art/characters/internet-memes/milk-frog/)
+
 人物包已内嵌专属 `persona` 和互动台词。Python v0.7.3 支持导入这些动画及彩蛋；人设生效需要支持悬浮小助手 `persona` 字段的新版客户端（当前 `main` 已支持）。
 
 ## 导入
@@ -92,4 +100,4 @@ python scripts/validate_packs.py --desktop-source /path/to/umeko-desktop
 
 预览图导出使用 Pillow。相同环境下重复打包得到相同的 ZIP 校验值。
 
-本仓库原创动物资源与工具按 MIT 许可证提供。BanG Dream!、Hyouka、初音未来、月薪喵与 ONIMAI 人物包属于非官方同人改编，原角色与系列权利归相应权利人，具体说明见各包 `LICENSE.txt`。
+本仓库原创动物资源与工具按 MIT 许可证提供。BanG Dream!、Hyouka、初音未来、月薪喵、ONIMAI 与奶蛙人物包属于非官方同人改编，原角色与系列权利归相应权利人，具体说明见各包 `LICENSE.txt`。
